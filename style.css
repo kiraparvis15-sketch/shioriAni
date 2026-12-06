@@ -1,0 +1,459 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #100C18;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+/* ===== NAVIGATION BAR ===== */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 8%;
+  background: #181222;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+header h1 {
+  font-size: 25px;
+  letter-spacing: 2px;
+}
+
+header h1 span {
+  color: #A855F7;
+}
+
+nav a {
+  color: #CCCCCC;
+  text-decoration: none;
+  margin-left: 20px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #C084FC;
+}
+
+/* ===== HERO & AUTO-SUGGEST SEARCH ===== */
+.hero {
+  text-align: center;
+  padding: 70px 20px;
+  background: linear-gradient(135deg, #211333, #100C18);
+}
+
+.subtitle {
+  color: #C084FC;
+  letter-spacing: 3px;
+  font-size: 13px;
+}
+
+.hero h2 {
+  font-size: 38px;
+  margin: 15px 0;
+}
+
+.hero p {
+  color: #CCCCCC;
+  margin-bottom: 25px;
+  max-width: 650px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.search-wrapper {
+  position: relative;
+  max-width: 580px;
+  margin: 0 auto;
+}
+
+.search-box {
+  display: flex;
+  gap: 10px;
+}
+
+.hero input {
+  width: 100%;
+  padding: 15px;
+  border: 1px solid #A855F7;
+  border-radius: 8px;
+  background: #21182E;
+  color: white;
+  outline: none;
+}
+
+.search-box button {
+  padding: 15px 25px;
+  border: none;
+  border-radius: 8px;
+  background: #9333EA;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.search-box button:hover {
+  background: #A855F7;
+}
+
+.autocomplete-list {
+  position: absolute;
+  top: 55px;
+  left: 0;
+  right: 0;
+  background: #1C1528;
+  border: 1px solid #9333EA;
+  border-radius: 8px;
+  z-index: 100;
+  text-align: left;
+  max-height: 300px;
+  overflow-y: auto;
+  display: none;
+}
+
+.autocomplete-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 14px;
+  border-bottom: 1px solid #2D1F42;
+  cursor: pointer;
+}
+
+.autocomplete-item:hover {
+  background: #2D1F42;
+}
+
+.autocomplete-item img {
+  width: 36px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+/* ===== GENRE FILTER BUTTONS ===== */
+.genre-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.filter-btn {
+  padding: 8px 16px;
+  border: 1px solid #9333EA;
+  border-radius: 20px;
+  background: #1C1528;
+  color: #CCCCCC;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+  background: #9333EA;
+  color: white;
+}
+
+/* ===== ANIME COLLECTION ===== */
+main {
+  padding: 40px 8%;
+}
+
+main h2 {
+  margin-bottom: 20px;
+  font-size: 26px;
+}
+
+.anime-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  width: 100%;
+}
+
+.anime-card {
+  background: #1C1528;
+  width: 220px;
+  padding: 15px;
+  border-radius: 12px;
+  transition: 0.3s;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.anime-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 20px #8B5CF6;
+}
+
+.anime-card img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.anime-card h3 {
+  margin: 12px 0 5px;
+  font-size: 16px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.anime-card p {
+  color: #BCA9CE;
+  font-size: 13px;
+}
+
+.anime-card button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 6px;
+  background: #9333EA;
+  color: white;
+  cursor: pointer;
+}
+
+.anime-card button:hover {
+  background: #A855F7;
+}
+
+.watchlist-btn {
+  background: #2D1F42 !important;
+  border: 1px solid #9333EA !important;
+  margin-top: 6px !important;
+}
+
+/* ===== DETAILS & CHIAKI-STYLE WATCH ORDER ===== */
+.details {
+  max-width: 920px;
+  margin: auto;
+  padding: 40px 8%;
+}
+
+.details-header {
+  display: flex;
+  gap: 25px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+.details-header img {
+  width: 220px;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+.details-header div {
+  flex: 1;
+  min-width: 260px;
+}
+
+.details h1 {
+  font-size: 32px;
+  color: #C084FC;
+  margin-bottom: 10px;
+}
+
+.details h2 {
+  margin: 28px 0 14px;
+  font-size: 22px;
+  color: #E9D5FF;
+}
+
+.meta-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 15px;
+}
+
+.badge {
+  background: #2D1F42;
+  color: #E9D5FF;
+  padding: 5px 12px;
+  border-radius: 15px;
+  font-size: 12px;
+  border: 1px solid #7E22CE;
+}
+
+.description {
+  color: #CCCCCC;
+  line-height: 1.6;
+  font-size: 14px;
+}
+
+/* ===== OFFICIAL TRAILER / PV ===== */
+.trailer-box {
+  background: #1C1528;
+  border: 1px solid #2D1F42;
+  border-radius: 10px;
+  padding: 14px;
+  margin-bottom: 28px;
+}
+
+.trailer-frame-wrap {
+  position: relative;
+  width: 100%;
+  padding-top: 56.25%;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #100C18;
+}
+
+.trailer-frame-wrap iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.trailer-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 12px;
+  font-size: 12px;
+  color: #BCA9CE;
+}
+
+.trailer-footer a {
+  color: #C084FC;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.trailer-footer a:hover {
+  text-decoration: underline;
+}
+
+.trailer-empty {
+  background: #181222;
+  border: 1px dashed #3B2759;
+  border-radius: 8px;
+  padding: 16px;
+  color: #BCA9CE;
+  font-size: 14px;
+  margin-bottom: 28px;
+}
+
+/* Format Filter Checkboxes (TV, Movie, Special, OVA) like chiaki.site */
+.format-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  background: #181222;
+  padding: 14px 18px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.format-filters label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  color: #E9D5FF;
+}
+
+/* Chiaki-style Watch Order List Row */
+.chiaki-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: #1C1528;
+  padding: 14px;
+  border-radius: 8px;
+  border-left: 4px solid #A855F7;
+  margin-bottom: 12px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.chiaki-row:hover {
+  background: #251B36;
+}
+
+.chiaki-row.special-row {
+  border-left-color: #6B7280;
+  opacity: 0.85;
+}
+
+.chiaki-row img {
+  width: 55px;
+  height: 78px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.chiaki-info h3 {
+  font-size: 16px;
+  margin-bottom: 4px;
+}
+
+.chiaki-info .eng-sub {
+  font-size: 13px;
+  color: #BCA9CE;
+  margin-bottom: 6px;
+}
+
+.chiaki-info .meta-line {
+  font-size: 12px;
+  color: #9CA3AF;
+}
+
+.chiaki-info .star {
+  color: #FBBF24;
+  font-weight: bold;
+}
+
+/* Voice Actors Grid */
+.cast-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.cast-card {
+  background: #1C1528;
+  padding: 12px;
+  border-radius: 8px;
+  border-left: 3px solid #C084FC;
+}
+
+.cast-card h4 {
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.cast-card p {
+  font-size: 12px;
+  color: #BCA9CE;
+}
+
+.back-button {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 20px;
+  background: #9333EA;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+}

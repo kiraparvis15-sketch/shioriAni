@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShioriAni — Watch Order & Anime Guide</title>
+  <meta name="description" content="ShioriAni anime watch order guide, database, genres, and watchlist powered by AniList.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>SHIORI<span>ANI</span></h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="#popular" onclick="resetHome(); return false;">All Anime</a>
+      <a href="#popular" onclick="showWatchlist(); return false;">My Watchlist (<span id="watchlist-count">0</span>)</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <p class="subtitle">ANIME SERIES WATCH ORDER & DATABASE</p>
+    <h2>Find Your Next Adventure.</h2>
+    <p>Finds all related titles, air dates, ratings, Japanese voice actors, and exact watch order for any anime.</p>
+    <div class="search-wrapper">
+      <div class="search-box">
+        <input type="text" id="search-input" placeholder="Start typing any anime name (e.g., Grisaia, Given, Haikyuu)..." autocomplete="off">
+        <button onclick="searchAnime()">Search</button>
+      </div>
+      <div class="autocomplete-list" id="autocomplete-list"></div>
+    </div>
+  </section>
+
+  <main id="popular">
+    <h2 id="section-title">Popular Anime</h2>
+
+    <div class="genre-filters" id="genre-filters">
+      <button class="filter-btn active" onclick="filterByGenre('', this)">All</button>
+      <button class="filter-btn" onclick="filterByGenre('Action', this)">Action</button>
+      <button class="filter-btn" onclick="filterByGenre('Adventure', this)">Adventure</button>
+      <button class="filter-btn" onclick="filterByGenre('Romance', this)">Romance</button>
+      <button class="filter-btn" onclick="filterByGenre('Fantasy', this)">Fantasy</button>
+      <button class="filter-btn" onclick="filterByGenre('Sports', this)">Sports</button>
+      <button class="filter-btn" onclick="filterByGenre('Mystery', this)">Mystery</button>
+    </div>
+
+    <div class="anime-container" id="anime-container">
+      <p class="loading">Fetching anime database...</p>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
